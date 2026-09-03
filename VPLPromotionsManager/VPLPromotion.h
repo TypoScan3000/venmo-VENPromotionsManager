@@ -13,10 +13,10 @@ typedef void(^VPLPromotionAction)();
 ///The event that should occur when a promotion is triggered.
 @property (nonatomic, copy) VPLPromotionAction action;
 
-///The first date this promotion can possibly trigger.If startDate is nil, any date prior to the endDate is a valid trigger date.
+///The first date this promotion can possibly trigger. If startDate is nil, any date prior to the endDate is a valid trigger date.
 @property (nonatomic, strong) NSDate *startDate;
 
-///The last date this promotion can possible trigger. If endDate is nil, any date after the startDate is a valid trigger date.
+///The last date this promotion can possibly trigger. If endDate is nil, any date after the startDate is a valid trigger date.
 @property (nonatomic, strong) NSDate *endDate;
 
 /**

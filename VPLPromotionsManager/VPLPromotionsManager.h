@@ -23,17 +23,17 @@ typedef NS_ENUM(NSUInteger, VPLMultipleTriggerOnRefreshType) {
 ///A custom (and optional) location service to be used instead of the gps service. If permission has already been granted to the app for GPS or if shouldRequestGPSAccess is YES, the GPS will always be used. The custom service cannot be used for region promotions which require the GPS service.
 @property (nonatomic, strong) id<VPLLocationServiceProtocol> locationFetchServer;
 
-///YES if the VLPPromotionsManager is checking for location based promotions at the rate specified by the refresh interval. NO otherwise.
+///YES if the VPLPromotionsManager is checking for location based promotions at the rate specified by the refresh interval. NO otherwise.
 @property (nonatomic, assign) BOOL isRunning;
 
-//The number of seconds between location requests. This default to 60 seconds at intialization.
+//The number of seconds between location requests. This defaults to 60 seconds at initialization.
 @property (nonatomic, assign) NSUInteger refreshInterval;
 
 /**
  Creates a promotion object instance. If you are creating a singleton object use startWithPromotions: instead.
  @param promotions promotions array of VPLPromotion objects in order of fire priority.
  @param shouldRequestGPSAccess YES if the manager instance should ask for GPS permissions. If set to NO, the manager will use the locationFetchServer. If locationFetchServer is not set and shouldRequestGPSAccess is NO, no location requests will be made.
- @return An `VPLPromotionsManager` instance
+ @return A `VPLPromotionsManager` instance
  */
 - (instancetype)initWithPromotions:(NSArray *)promotions
             shouldRequestGPSAccess:(BOOL)shouldRequestGPSAccess;
@@ -46,7 +46,7 @@ typedef NS_ENUM(NSUInteger, VPLMultipleTriggerOnRefreshType) {
 - (void)setPromotions:(NSArray *)promotions;
 
 /**
- Begins monitoring for location based promotions at the the refresh rate rate specified during initialization. This function does not repeat if refresh rate was set to VPLPromotionsManagerRefreshIntervalNone.  This is also automatically called in startWithPromotions:
+ Begins monitoring for location based promotions at the refresh rate specified during initialization. This function does not repeat if refresh rate was set to VPLPromotionsManagerRefreshIntervalNone.  This is also automatically called in startWithPromotions:
  */
 - (void)startMonitoringForPromotionLocations;
 

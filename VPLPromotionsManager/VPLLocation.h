@@ -7,7 +7,7 @@ extern NSString *VPLLocationStateKey;
 extern NSString *VPLLocationCountryKey;
 
 /**
- `VPLLocation` is an object that should be created by a VPLLocationService. It should contain either a city, state, and country or a location created by latitude and longitude coordiantes.
+ `VPLLocation` is an object that should be created by a VPLLocationService. It should contain either a city, state, and country or a location created by latitude and longitude coordinates.
  */
 @interface VPLLocation : NSObject
 
@@ -18,7 +18,7 @@ extern NSString *VPLLocationCountryKey;
 - (instancetype)initWithLocationDictionary:(NSDictionary *)userLocation;
 
 /**
- @return YES if the VPLLocation contains either a city, state, and country or a location created by latitude and longitude coordiantes.
+ @return YES if the VPLLocation contains either a city, state, and country or a location created by latitude and longitude coordinates.
 */
 - (BOOL)isValid;
 
